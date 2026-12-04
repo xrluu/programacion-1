@@ -1,5 +1,5 @@
 password = input("Dame una contraseña (debe tener al menos 5 caracteres, una mayúscula, una minúscula, un número y un carácter especial): ").strip()
-
+#si
 def requisitosFaltantes(password):
     faltantes = []
     hayLetraMayuscula = False
